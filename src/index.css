@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 76 12% 77%;
+    --foreground: 24 18% 26%;
+
+    --card: 76 12% 82%;
+    --card-foreground: 24 18% 26%;
+
+    --popover: 76 12% 85%;
+    --popover-foreground: 24 18% 26%;
+
+    --primary: 157 82% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 34 12% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 76 10% 72%;
+    --muted-foreground: 24 10% 42%;
+
+    --accent: 157 82% 32%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 76 10% 68%;
+    --input: 76 10% 70%;
+    --ring: 157 82% 32%;
+
+    --radius: 0.5rem;
+
+    --nav: 160 75% 12%;
+    --nav-foreground: 76 12% 90%;
+
+    --sidebar-background: 76 12% 82%;
+    --sidebar-foreground: 24 18% 26%;
+    --sidebar-primary: 157 82% 32%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 34 12% 60%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 76 10% 68%;
+    --sidebar-ring: 157 82% 32%;
+
+    --font-heading: 'DM Serif Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+}
